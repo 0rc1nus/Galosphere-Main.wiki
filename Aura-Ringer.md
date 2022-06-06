@@ -1,7 +1,3 @@
-# Mechanics
-
-## Aura Ringer
-
 ### Procedures:
 * Right click the block with allurite block
 

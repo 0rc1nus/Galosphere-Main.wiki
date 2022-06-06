@@ -1,3 +1,3 @@
 ## Welcome to the Galosphere wiki!
 
-Information will come soon..
+I gave up

@@ -1,5 +1,5 @@
 ## Welcome to the Galosphere wiki!
-![](https://cdn.discordapp.com/attachments/965279556036599909/983168240714928168/galosphere_background.png)
+![](https://cdn.discordapp.com/attachments/965279556036599909/990026517687967804/crystal_canyons.png)
 
 Galosphere is a mod that aims to improve the underground by adding a vast amount of new content. 
 

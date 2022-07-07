@@ -1,6 +1,6 @@
 ## Welcome to the Galosphere wiki!
 ![](https://cdn.discordapp.com/attachments/965279556036599909/990026517687967804/crystal_canyons.png)
-[![Discord](https://img.shields.io/discord/740028725654978610?color=9cb4b2&label=%20&labelColor=5d7170&logoColor=white&style=for-the-badge&logo=discord)](https://discord.gg/HSyVPZTFvF)
+[![Discord](https://img.shields.io/discord/740028725654978610?color=9cb4b2&label=%20&labelColor=5d7170&logoColor=white&style=for-the-badge&logo=discord)](https://discord.gg/HSyVPZTFvF)`
 
 Galosphere currently adds one new biome which is the Crystal Canyons with a new type of mineral named silver. 
 

@@ -12,7 +12,7 @@
 * Granite -> Red sand
 * Red sand -> Sand
 * Cobblestone -> Gravel
-* This mechanic is data-driven, thus you can add more lumiere reformings 
+* This mechanic is data-driven, thus players can add more lumiere reformings if they want to 
 ## Combustion Table
 * A new workstation table that allows the players to customize their own silver bombs. 
 * Gunpowder increases the blast radius

@@ -1,5 +1,5 @@
 ## Silver
-* Items: Silver Ingot, raw silver, silver nugget
+* Items: Silver Ingot, Raw Silver, Silver Nugget
 ## Crystal shards
 * Items: Allurite shard, Lumiere Shard
 ## Silver Bomb

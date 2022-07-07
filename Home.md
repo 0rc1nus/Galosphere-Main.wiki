@@ -5,9 +5,8 @@ Galosphere currently adds one new biome which is the Crystal Canyons with a new 
 
 Team members:
 * Owner | Gameplay Developer: Orcinus
-* Artist | Sound Designer: Ninni
-* Ambassador: Binome
-* Fabric Porter: Dopadream
+* Art lead: Ninni
+* Ambassador | QA Specialist: Binome
 
 If you have any questions or suggestions, you can join my discord server and put them either in the galosphere channel or the mod-suggestions channel!
 https://discord.gg/HSyVPZTFvF

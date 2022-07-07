@@ -3,7 +3,7 @@
 ## Crystal shards
 * Items: Allurite shard, Lumiere Shard
 ## Silver Bomb
-* This projectile can be customized with combustion table to enhance its traits. As expected, they will explode after a certain amount of time
+* This projectile can be customized with combustion table to enhance its traits. As expected, they will explode after a certain amount of time. They can only explode blocks that has a low resistance
 ## Sterling Armor
 * Items: Sterling helmet, Sterling chestplate, Sterling leggings, Sterling boots, Sterling Horse Armor
 * These armors have a new attribute named Explosion Resistance which mitigates the explosive damage. In addition, they will prevent the players from sinking into the powder snow. 

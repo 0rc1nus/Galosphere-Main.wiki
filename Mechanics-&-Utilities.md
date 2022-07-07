@@ -1,0 +1,23 @@
+## Aura Ringer
+* Activate this block by right-clicking it with an allurite block
+* Emits aura particles in dark areas. They only emit particles within a radius of 10
+* Emits a new status effect called illusive
+## Warped Anchor
+* Activate this block by right-clicking it with an allurite block
+* There are 4 slots which can be charged, when an enderpearl lands on a platform near a warped anchor. It will teleport the player to the warped anchor, However, this does not work for consuming a chorus fruit
+## Lumiere Composter
+* Right click a semi-filled composter with lumiere shard will turn the compost into lumiere compost, which drops glowstone dust when it's fully filled
+## Charged Lumiere
+* Get this block by striking the lumiere blocks with lightning. Placing a certain type of block on top of a charged lumiere will turn the block into another form of block (This process is called Lumiere Reforming)
+* Granite -> Red sand
+* Red sand -> Sand
+* Cobblestone -> Gravel
+* This mechanic is data-driven, thus you can add more lumiere reformings 
+## Combustion Table
+* A new workstation table that allows the players to customize their own silver bombs. 
+* Gunpowder increases the blast radius
+* String increases the duration
+* Slimeball increases the bounciness of the bomb
+
+* Lead ingot creates the shrapnel effect similar to the Shrapnel Bomb ( Oreganized Exclusive )
+* Amber creates a fire spread ( Darker Depths Exclusive & Coming soon) 

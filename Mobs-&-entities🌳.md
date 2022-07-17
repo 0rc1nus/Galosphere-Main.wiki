@@ -1,6 +1,6 @@
 ## Sparkles
 * Sparkles are semi-aquatic crystalized lizards that can be found in Crystal Canyons
-* They come with 3 variants. (i.e. allurite, lumiere, none)
+* They come in 3 variants. (i.e. allurite, lumiere, none)
 * They can be bred with glow lichen
 * If a sparkle finds a crystal cluster that is not emitting particles / pollinated, they will walk towards it and bite the crystal to form a shattered variant which will start emitting particles. (The texture will not change but it will start emitting particles)
 * Right-clicking them with a pickaxe will extract the crystal from the tail

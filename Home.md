@@ -12,6 +12,10 @@
     <img alt="CurseForge" src="https://img.shields.io/badge/Curseforge-Orcinus?label=&color=9cb4b2&labelColor=5d7170&style=for-the-badge&logo=Curseforge&logoColor=white">
   </a>
 
+  <a href="https://www.patreon.com/orcinuslounge">
+    <img alt="Patreon" src="https://img.shields.io/badge/Patreon-Orcinus?label=&color=9cb4b2&labelColor=5d7170&style=for-the-badge&logo=Patreon&logoColor=white">
+  </a>
+
 </p>
 
 Galosphere aims to expand the underground and the combat system. Currently, it adds one new biome which is the Crystal Canyons with a new type of mineral named silver which can be utilized to craft different objects. 

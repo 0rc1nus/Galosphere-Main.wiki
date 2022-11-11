@@ -10,3 +10,7 @@
 * Teleport to a warped anchor
 ## Balanced, as all things should be
 * Obtain all crystal lamps
+## Spread the light!
+* Deploy a Glow Flare
+## Watchdog
+* Spectate a Spectre

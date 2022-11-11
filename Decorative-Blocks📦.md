@@ -9,6 +9,17 @@
 * Stairs and slabs are also available for the respective blocks
 ## Crystal lamps
 * Blocks: Amethyst lamp, Allurite lamp, Lumiere lamp
-* These blocks have a light level of 15
+* Emits a light level of 15
 ## Silver Blocks
 * Blocks: Block of Silver, Block of Raw Silver, Silver Ore, Deepslate Silver Ore
+## Lichen Blocks
+* Blocks: Lichen Moss, Bowl Lichen, Lichen Roots, Lichen Shelf, Lichen Cordyceps plant
+* These blocks can be composted
+## Potted Lichen plants
+* Blocks: Potted Lichen Roots, Potted Bowl Lichen
+## Chandelier
+* Block: Chandelier
+* Emits a light level of 15 
+## Glow Ink Clumps
+* Block: Glow Ink Clumps
+* Emits a light level of 7 if it is waterlogged, otherwise it will just emit a light level of 2 

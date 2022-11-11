@@ -4,7 +4,8 @@
 * Emits a new status effect called illusive
 ## Warped Anchor
 * Activate this block by right-clicking it with an allurite block
-* There are 4 slots which can be charged, when an enderpearl lands on a platform near a warped anchor. It will teleport the player to the warped anchor, However, this does not work for consuming a chorus fruit
+* There are 4 slots which can be charged, when an enderpearl lands on a platform near a warped anchor. It will teleport the player to the warped anchor, However, this does not work with consuming a chorus fruit
+* Teleporting to a warped anchor will not damage a player nor will it deal damage to a player
 ## Lumiere Composter
 * Right click a semi-filled composter with lumiere shard will turn the compost into lumiere compost, which drops glowstone dust when it's fully filled
 ## Charged Lumiere

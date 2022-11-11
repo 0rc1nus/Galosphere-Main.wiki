@@ -7,3 +7,8 @@
 * Fortune enchantment can increase the number of crystals that it drops. This will also take 5-10 minutes for crystal regrowth
 * Silk touch enchantment will drop a cluster instead of shards. This will take 10-20 minutes for crystal regrowth
 * They will grow a different type of crystal if the extraction has taken place, the regrowth cooldown can be sped up by feeding them with glow lichen
+
+## Spectre
+* Spectres are new flying mobs that can be found in Lichen Caves
+* They spawn as an ambient mob. So if you want them to be persistent, you need to collect them with a glass bottle and give them a custom name.
+* In order to spectate them, you need to give it with an allurite shard to make them "spectatable", and link it with a spyglass to get a spectre bound spyglass which can be used to spectate the spectres

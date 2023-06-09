@@ -1,3 +1,5 @@
+## Allurite block
+* Placing an allurite block adjacent to a block that produces sound will mitigate the sounds by 90%
 ## Monstrometer
 * Activate this block by right-clicking it with an lumiere block
 * Emits aura particles in dark areas. They only emit particles within a radius of 16

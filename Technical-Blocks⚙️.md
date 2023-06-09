@@ -1,7 +1,7 @@
-## Aura Ringer
-* Activate this block by right-clicking it with an allurite block
-* Emits aura particles in dark areas. They only emit particles within a radius of 10
-* Emits a new status effect called illusive
+## Monstrometer
+* Activate this block by right-clicking it with an lumiere block
+* Emits aura particles in dark areas. They only emit particles within a radius of 16
+* Highlights hostile mobs within the area
 ## Warped Anchor
 * Activate this block by right-clicking it with an allurite block
 * There are 4 slots which can be charged, when an enderpearl lands on a platform near a warped anchor. It will teleport the player to the warped anchor, However, this does not work with consuming a chorus fruit

@@ -1,3 +1,6 @@
+## Silver Building Blocks
+* Blocks: Silver Block, Silver Panel, Silver Panel Slab, Silver Panel Stairs, Silver Tiles, Silver Tiles Slab, Silver Tiles Stairs, Silver Lattice
+* Interacting a silver lattice with glow berries can turn them into glow berries silver lattice
 ## Crystal Blocks
 * Blocks: Allurite block, Lumiere block
 * Can craft with them to make new various objects

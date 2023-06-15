@@ -10,5 +10,9 @@
 
 ## Spectre
 * Spectres are new flying mobs that can be found in Lichen Caves
++ They can be bred with lichen shelves which will produce 1-4 specterpillars
 * They spawn as an ambient mob. So if you want them to be persistent, you need to collect them with a glass bottle and give them a custom name.
 * In order to spectate them, you need to give it with an allurite shard to make them "spectatable", and link it with a spyglass to get a spectre bound spyglass which can be used to spectate the spectres
+
+## Specterpillars
+* Specterpillars are a type of offspring that originated from the spectres. These small adorable creatures can grow into a spectre by feeding them a specific amount of lichen shelves. After they stop eating the shelves, they will find the nearest lichen moss and dig into it and plant a lichen cordyceps onto the moss 

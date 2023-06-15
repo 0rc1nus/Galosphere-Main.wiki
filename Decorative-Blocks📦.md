@@ -18,6 +18,10 @@
 ## Lichen Blocks
 * Blocks: Lichen Moss, Bowl Lichen, Lichen Roots, Lichen Shelf, Lichen Cordyceps plant
 * These blocks can be composted
+## Lichen Moss
+* Emits light level of 15 when stepped on or powered by a nearby redstone signal
+## Lichen Cordyceps
+* Eating one will increase the air supply of a player
 ## Potted Lichen plants
 * Blocks: Potted Lichen Roots, Potted Bowl Lichen
 ## Chandelier

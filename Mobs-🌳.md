@@ -10,7 +10,7 @@
 
 ## Spectre
 * Spectres are new flying mobs that can be found in Lichen Caves
-+ They can be bred with lichen shelves which will produce 1-4 specterpillars
+* They can be bred with lichen shelves which will produce 1-4 specterpillars
 * They spawn as an ambient mob. So if you want them to be persistent, you need to collect them with a glass bottle and give them a custom name.
 * In order to spectate them, you need to give it with an allurite shard to make them "spectatable", and link it with a spyglass to get a spectre bound spyglass which can be used to spectate the spectres
 
@@ -18,4 +18,6 @@
 * Specterpillar is a new type of offspring that originates from the spectres. These small adorable creatures can grow into a spectre by feeding them a specific amount of lichen shelves. After they stop eating the shelves, they will find the nearest lichen moss and dig into it and plant a lichen cordyceps onto the moss 
 
 ## Preserved
-* Preserved is a new zombie variant that is always summoned by a causal factor. They can either get spawned by a "Pink Salt Chamber" (Block) or a "Berserker" (Mob/Boss). If they were to get summoned by a "Pink Salt Chamber", they will have a 75% chance of dropping pink salt clusters. Preserved is slightly stronger and faster when compared to a regular zombie. Additionally, they will survive in daylight, meaning that they will not conflagrate when exposed to sunlight. 
+* Preserved is a new zombie variant that is always summoned by a causal factor. They can either get spawned by a "Pink Salt Chamber" (Block) or a "Berserker" (Mob/Boss). 
+* If they were to get summoned by a "Pink Salt Chamber", they will have a 75% chance of dropping pink salt clusters. 
+* Preserved is slightly stronger and faster when compared to a regular zombie. Additionally, they will survive in daylight, meaning that they will not conflagrate when exposed to sunlight. 

@@ -8,5 +8,11 @@
 * Contains large lichen mushrooms
 * Contains tall lichen cordyceps
 
+## Pink Salt Caves
+* Usually found in mountainous areas
+* Covered in pink salt patches that are placed in a noise map
+* Covered in pink salt straw clusters
+* Contains mini pink salt pools
+
 ## Natural Generation
 * Silver ores can be found at y level -63 to 8

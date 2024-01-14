@@ -30,3 +30,16 @@
 ## Glow Ink Clumps
 * Block: Glow Ink Clumps
 * Emits a light level of 7 if it is waterlogged, otherwise it will just emit a light level of 2 
+## Pink Salt Blocks
+* Blocks: Pink Salt, Rose Pink Salt, Pastel Pink Salt, (Comes with Stairs, Slabs, Polished, Bricks, and Chiseled)
+* If a soul fire source was placed underneath a pink salt, they will be converted it into a paler version. The conversion pattern would look like this (Pink Salt -> Rose Pink Salt -> Pastel Pink Salt)
+## Pink Salt Clusters
+* Block: Pink Salt Cluster
+* Can drop 4+ Pink Salt Shards
+* Can be used for crafting a Pink Salt Lamp (+ Silver Ingot)
+## Pink Salt Straw
+* Block: Pink Salt Straw
+* Has a random chance of dropping itself when mined
+* When it hangs down from the ceiling, it will check for composters or copper blocks that are in a vertical range of 7. 
+* If there is a filled composter underneath it, it will have a 50% chance of converting the composter into a saline composter (Converts the compost into coarse dirt)
+* If there is a copper block underneath it, it will have a 0.15% chance of aging the copper.   

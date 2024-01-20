@@ -24,3 +24,7 @@
 
 * Lead ingot creates the shrapnel effect similar to the Shrapnel Bomb ( Oreganized Exclusive )
 * Amber creates a fire spread ( Darker Depths Exclusive & Coming soon) 
+## Pink Salt Chamber
+* Attaching a pink salt cluster in any face of the block will activate the chamber block and charge it up
+* Getting close to it in survival will summon 3-5 (4-10 in hard mode) preserves
+* After killing all the preserves, it will set a 5 minutes cooldown before charging up again

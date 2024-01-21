@@ -28,3 +28,14 @@
 * Attaching a pink salt cluster in any face of the block will activate the chamber block and charge it up
 * Getting close to it in survival will summon 3-5 (4-10 in hard mode) preserves
 * After killing all the preserves, it will set a 5 minutes cooldown before charging up again
+## Stranded Membrane Block
+* A new variant of cured membrane block that is permeable and transparent
+* It can be used to transit items based on its facing direction state
+## Shadow Frame
+* A new technical decor block that can mimic other blocks based on what you have right clicked it with
+* It's collision can be controlled. If it is being powered by redstone, it will be collidable. Otherwise, it will stay non-collidable
+* Meaning you can create hidden rooms or traps  
+## Silver Balance
+* A new silver-type mechanical block that can be used to measure the strength and resistance of a block that is placed above
+* They will output a redstone signal based on how much strength and resistance the block holds
+* Meaning obsidian will produce a higher redstone output, and a oak plank will produce a lower redstone output

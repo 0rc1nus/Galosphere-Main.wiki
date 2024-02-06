@@ -33,7 +33,7 @@
 ## Pink Salt Blocks
 * Blocks: Pink Salt, Rose Pink Salt, Pastel Pink Salt, (Comes with Stairs, Slabs, Polished, Bricks, and Chiseled)
 * If a soul fire source was placed underneath a pink salt, they will be converted it into a paler version. The conversion pattern would look like this (Pink Salt -> Rose Pink Salt -> Pastel Pink Salt)
-![PinkSaltConversion](https://github.com/0rc1nus/Galosphere-Main/assets/76800218/332410a5-2875-426b-8658-9caf4c14cae2)
+![Pink_Salt_Conversion](https://github.com/0rc1nus/Galosphere-Main/assets/76800218/332410a5-2875-426b-8658-9caf4c14cae2)
 ## Pink Salt Clusters
 * Block: Pink Salt Cluster
 * Can drop 4+ Pink Salt Shards

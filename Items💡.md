@@ -18,6 +18,13 @@
 * Glow flare is a new type of projectile that can be launched by hand or a crossbow, similar to a firework rocket. When the glow flare hits a block, it will start to spread a new type of light source called glow ink clumps
 ## Spectre Bound Spyglass
 * Spectre Bound Spyglass is a new type of spyglass that can be used to spectate a spectre. The spectating only works if you are close to the linked spectre by 110 blocks
+## Salted Jerky
+* A new food source that can be crafted with 4 pink salt shards and 1 rotten flesh
+## Preserved Flesh
+* A new food source that can be obtained from killing the berserker. This food source is different compared to other food sources, because it has a durability of 180 which only depletes when a player eats it
+## Preserved Tempalte
+* A new item that can be used in a smithing table with any non-block or shulker box item 
+* Whenever a player dies, it will retain the item in the player's inventory
 ## Saltbound Tablet
 * Saltbound Tablet can be obtained by combining a pink salt shard, preserved flesh, and preserved template together in a smithing table
 * You can charge the item to create a row of pink salt pillars. If you look down while you're charging it, players can create a circle of pillars around themselves

@@ -26,7 +26,3 @@ Team members:
 * Sound Engineer | Gameplay Developer: bunten
 
 If you have any questions or suggestions, you can join my discord server and put them either in the galosphere channel or the mod-suggestions channel!
-
-Contribution
-* Silver ore distribution (Thanks to dabomb6405)
-* en_pt translation (Thanks to thelegitdolt)

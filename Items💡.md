@@ -18,6 +18,10 @@
 * Glow flare is a new type of projectile that can be launched by hand or a crossbow, similar to a firework rocket. When the glow flare hits a block, it will start to spread a new type of light source called glow ink clumps
 ## Spectre Bound Spyglass
 * Spectre Bound Spyglass is a new type of spyglass that can be used to spectate a spectre. The spectating only works if you are close to the linked spectre by 110 blocks
+## Barometer
+* A new Silver Trinket that can be used to predict the upcoming weather
+## Cured Membrane
+* A new item that can be used to craft a storage block, shadow frames, stranded membranes, and a new potion called Potion of Astral
 ## Salted Jerky
 * A new food source that can be crafted with 4 pink salt shards and 1 rotten flesh
 ## Preserved Flesh

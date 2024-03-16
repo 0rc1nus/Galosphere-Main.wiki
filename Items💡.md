@@ -18,3 +18,7 @@
 * Glow flare is a new type of projectile that can be launched by hand or a crossbow, similar to a firework rocket. When the glow flare hits a block, it will start to spread a new type of light source called glow ink clumps
 ## Spectre Bound Spyglass
 * Spectre Bound Spyglass is a new type of spyglass that can be used to spectate a spectre. The spectating only works if you are close to the linked spectre by 110 blocks
+## Saltbound Tablet
+* Saltbound Tablet can be obtained by combining a pink salt shard, preserved flesh, and preserved template together in a smithing table
+* You can charge the item to create a row of pink salt pillars. If you look down while you're charging it, players can create a circle of pillars around themselves
+* Saltbound Tablet can also be enchanted with several vanilla enchantments or new enchantments that can only be found in the pink salt shrine (i.e. Enfeelble, Sustain, and Rupture)  

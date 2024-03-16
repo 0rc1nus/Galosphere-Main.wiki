@@ -23,8 +23,7 @@ Galosphere aims to expand the underground and the combat system. Currently, it a
 Team members:
 * Owner | Gameplay Developer: Orcinus
 * Lead Artist: Ninni
-* Sound Engineer: bunten
-* Ambassador: Binome
+* Sound Engineer | Gameplay Developer: bunten
 
 If you have any questions or suggestions, you can join my discord server and put them either in the galosphere channel or the mod-suggestions channel!
 

@@ -13,6 +13,11 @@
 * Covered in pink salt patches that are placed in a noise map
 * Covered in pink salt straw clusters
 * Contains mini pink salt pools
+* Contains a "Pink Salt Shrine" Structure
+
+## Pink Salt Shrine
+* A new underground structure that contains lucrative loot and ominous rooms
+* It also contains a mysterious statue at the end of the structure which could potentially lead to a phenomenally challenging battle 
 
 ## Natural Generation
 * Silver ores can be found at y level -63 to 8

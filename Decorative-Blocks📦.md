@@ -1,5 +1,9 @@
 ## Palladium Building Blocks
 * Blocks: Palladium Block, Palladium Panel, Palladium Panel Slab, Palladium Panel Stairs, Palladium Tiles, Palladium Tiles Slab, Palladium Tiles Stairs, Palladium Lattice
+## Palladium Light Blocks
+* Blocks: Chandeliers, Soul Chandeliers, Light Stand, Soul Light Stand
+## Weapon Rack
+* Displays weapon or tool similar to an item frame. Trident has its own model
 * Interacting a Palladium Lattice with glow berries can turn them into glow berries Palladium Lattice
 ## Crystal Blocks
 * Blocks: Allurite block, Lumiere block

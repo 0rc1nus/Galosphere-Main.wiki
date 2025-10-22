@@ -18,6 +18,13 @@
 * Specterpillar is a new type of offspring that originates from the spectres. These small adorable creatures can grow into a spectre by feeding them a specific amount of lichen shelves. After they stop eating the shelves, they will find the nearest lichen moss and dig into it and plant a lichen cordyceps onto the moss 
 
 ## Preserved
-* Preserved is a new zombie variant that is always summoned by a causal factor. They can either get spawned by a "Pink Salt Chamber" (Block) or a "Berserker" (Mob/Boss). 
-* If they were to get summoned by a "Pink Salt Chamber", they will have a 75% chance of dropping pink salt clusters. 
+* Preserved is a new zombie variant that is always summoned by a causal factor. They can get spawned by Berserker (Mob/Boss). 
 * Preserved is slightly stronger and faster when compared to a regular zombie. Additionally, they will survive in daylight, meaning that they will not conflagrate when exposed to sunlight. 
+
+## Mole
+* Mole is a new animal that likes to dig in rocks and soil, and they occasionally like to chill in their mole burrows
+* Mole can be bred with spider eyes 
+* Mole will make a mole burrow if they are fed with silverfish
+* Moles will target silverfish
+* Moles will avoid flowers like allium
+* When a mole returns to their burrows, they will store a pouch in the mole burrows which can be collected by hand

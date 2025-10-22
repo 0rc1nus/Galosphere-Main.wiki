@@ -20,4 +20,5 @@
 * It also contains a mysterious statue at the end of the structure which could potentially lead to a phenomenally challenging battle 
 
 ## Natural Generation
-* Silver ores can be found at y level -63 to 8
+* Palladium ores can be found at y level -63 to 8
+* Palladium Dust Veins can generate next to stones that cover ores

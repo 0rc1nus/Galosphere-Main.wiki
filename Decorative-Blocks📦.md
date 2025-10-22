@@ -13,8 +13,8 @@
 ## Crystal lamps
 * Blocks: Amethyst lamp, Allurite lamp, Lumiere lamp
 * Emits a light level of 15
-## Silver Blocks
-* Blocks: Block of Silver, Block of Raw Silver, Silver Ore, Deepslate Silver Ore
+## Palladium Blocks
+* Blocks: Block of Palladium, Block of Raw Palladium, Palladium Ore, Deepslate Palladium Ore
 ## Lichen Blocks
 * Blocks: Lichen Moss, Bowl Lichen, Lichen Roots, Lichen Shelf, Lichen Cordyceps plant
 * These blocks can be composted
@@ -24,12 +24,10 @@
 * Eating one will increase the air supply of a player
 ## Potted Lichen plants
 * Blocks: Potted Lichen Roots, Potted Bowl Lichen
-## Chandelier
-* Block: Chandelier
-* Emits a light level of 15 
 ## Glow Ink Clumps
 * Block: Glow Ink Clumps
-* Emits a light level of 7 if it is waterlogged, otherwise it will just emit a light level of 2 
+* Can be placed with glow ink sac
+* Emits a light level of 15 
 ## Pink Salt Blocks
 * Blocks: Pink Salt, Rose Pink Salt, Pastel Pink Salt, (Comes with Stairs, Slabs, Polished, Bricks, and Chiseled)
 * If a soul fire source was placed underneath a pink salt, they will be converted it into a paler version. The conversion pattern would look like this (Pink Salt -> Rose Pink Salt -> Pastel Pink Salt)
@@ -47,6 +45,5 @@
 * 4 Pink Salt Straws can craft a pink salt block
 * Pink Salt Straws can also be renewed through this contraption 
 ![Straw_Growth](https://github.com/0rc1nus/Galosphere-Main/assets/76800218/68f06229-a11d-48e6-9a4c-7048395eb062)
-
 ## Gilded beads
 * A new decor block made with 6 gold ingots and 3 gold nuggets

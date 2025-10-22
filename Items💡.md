@@ -6,8 +6,12 @@
 * Items: Thirst, Wave (Found in Forgotten Ruins Suspicious blocks)
 ## Ancient City Map
 * Can be found through mining quests
+* Directs to the nearest ancient city on a map
 ## Faith Armor Trim
 * Can be found through mining quests
+## Opal Flakes
+* Can be found through mining quests
+* When used on any saplings, it will convert them into opal saplings which can be grown into an opal tree
 ## Broken Echo Bell
 * Can be found through mining quests
 ## Echo Bell

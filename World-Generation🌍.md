@@ -16,8 +16,14 @@
 * Contains a "Pink Salt Shrine" Structure
 
 ## Pink Salt Shrine
-* A new underground structure that contains lucrative loot and ominous rooms
+* A new underground structure that spawns in Pink Salt Caves
+* It contains lucrative loot and ominous rooms
 * It also contains a mysterious statue at the end of the structure which could potentially lead to a phenomenally challenging battle 
+
+## Forgotten Ruins
+* A new barren structure infested with silverfish that spawns anywhere underground
+* It contains infested structure pieces with suspicious gravel
+* It is also the only place where you can find mole burrows 
 
 ## Natural Generation
 * Palladium ores can be found at y level -63 to 8

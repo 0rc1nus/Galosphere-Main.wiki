@@ -2,12 +2,28 @@
 * Items: Palladium Ingot, Raw Palladium, Palladium Nugget
 ## Crystal shards
 * Items: Allurite shard, Lumiere Shard
+## Pottery Sherds
+* Items: Thirst, Wave (Found in Forgotten Ruins Suspicious blocks)
+## Ancient City Map
+* Can be found through mining quests
+## Faith Armor Trim
+* Can be found through mining quests
+## Broken Echo Bell
+* Can be found through mining quests
+## Echo Bell
+* Echo bell is a trinket that can be crafted with Broken Echo bell, 2 echo shards, 1 allurite shard, and a stick
+* It needs to be fueled with allurite shard and toggled in order to be activated
+* Echo Bell will emit crystal sounds or particles occasionally when it detects an ore (5x3x5)
+* The particles will direct you to the ore position
+* The fuel depletes every minute
 ## Rope Dart
 * Rope Dart can be crafted with an Allurite Shard and a String. When thrown, a player must continue holding until it can attaches something. The rope will automatically pull the player to the attached direction similar to a grappling hook. However, player's horizontal inputs can affect the pulling movement
 ## Monstrometer
 * Monstrometer is a Palladium Trinket that can detect Monster areas by emitting blue or yellow indicator particles. 
+* Monstrometer needs to be fueled with lumiere shard and toggled in order to be activated
 * Blue Particle: Monsters can spawn
 * Yellow Particle: Monsters cannot spawn
+* The fuel depletes after every use
 ## Palladium Bomb
 * This projectile can be customized with combustion table to enhance its traits. As expected, they will explode after a certain amount of time. They can only explode blocks that have a low resistance
 ## Sterling Armor

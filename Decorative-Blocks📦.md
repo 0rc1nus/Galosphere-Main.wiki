@@ -39,7 +39,7 @@
 ## Pink Salt Clusters
 * Block: Pink Salt Cluster
 * Can drop 4+ Pink Salt Shards
-* Can be used for crafting a Pink Salt Lamp (+ Silver Ingot)
+* Can be used for crafting a Pink Salt Lamp (+ Palladium Ingot)
 ## Pink Salt Straw
 * Block: Pink Salt Straw
 * Has a random chance of dropping itself when mined

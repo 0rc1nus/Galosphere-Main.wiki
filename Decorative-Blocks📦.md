@@ -1,5 +1,7 @@
+## Palladium Blocks
+* Blocks: Block of Palladium, Block of Raw Palladium, Palladium Ore, Deepslate Palladium Ore
 ## Palladium Building Blocks
-* Blocks: Palladium Block, Palladium Panel, Palladium Panel Slab, Palladium Panel Stairs, Palladium Tiles, Palladium Tiles Slab, Palladium Tiles Stairs, Palladium Lattice
+* Blocks: Block of Palladium, Block of Raw Palladium, Palladium Ore, Deepslate Palladium Ore, Palladium Block, Palladium Panel, Palladium Panel Slab, Palladium Panel Stairs, Palladium Tiles, Palladium Tiles Slab, Palladium Tiles Stairs, Palladium Lattice
 ## Palladium Light Blocks
 * Blocks: Chandeliers, Soul Chandeliers, Light Stand, Soul Light Stand
 ## Weapon Rack
@@ -17,8 +19,8 @@
 ## Crystal lamps
 * Blocks: Amethyst lamp, Allurite lamp, Lumiere lamp
 * Emits a light level of 15
-## Palladium Blocks
-* Blocks: Block of Palladium, Block of Raw Palladium, Palladium Ore, Deepslate Palladium Ore
+# Opal Building Blocks
+* Blocks: Opal Sapling, Opal Log, Block of Opal, Opal Bricks, Opal Bricks Slab, Opal Bricks Stairs, Opal Bricks Wall, Chiseled Opal
 ## Lichen Blocks
 * Blocks: Lichen Moss, Bowl Lichen, Lichen Roots, Lichen Shelf, Lichen Cordyceps plant
 * These blocks can be composted

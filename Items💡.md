@@ -2,6 +2,15 @@
 * Items: Palladium Ingot, Raw Palladium, Palladium Nugget
 ## Crystal shards
 * Items: Allurite shard, Lumiere Shard
+## Mining Pouch
+* Mining Pouches are found in mole burrows after moles buried them
+* Mining Pouches introduces a new system called "Mining Quests"
+* Mining Pouches have a list of requested items in their tooltips which a player needs to collect the respective items and put them inside the pouch
+* Once inserted, it cannot be taken out again
+* When the Pouch is fulfilled, it can be returned to any mole burrow and the mole burrow will start spitting gifts out
+* Mining Quest Weight & Gift Items
+<img width="436" height="138" alt="image" src="https://github.com/user-attachments/assets/c5a26ff8-ef65-45e2-978a-e6f5c1e80447" />
+
 ## Pottery Sherds
 * Items: Thirst, Wave (Found in Forgotten Ruins Suspicious blocks)
 ## Ancient City Map

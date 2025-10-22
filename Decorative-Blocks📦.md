@@ -24,12 +24,14 @@
 ## Opal Building Blocks
 * Blocks: Opal Sapling, Opal Log, Block of Opal, Opal Bricks, Opal Bricks Slab, Opal Bricks Stairs, Opal Bricks Wall, Chiseled Opal
 ## Lichen Blocks
-* Blocks: Lichen Moss, Bowl Lichen, Lichen Roots, Lichen Shelf, Lichen Cordyceps plant
+* Blocks: Lichen Moss, Bowl Lichen, Lichen Roots, Lichen Shelf, Lichen Cordyceps plant, Lichen Vines
 * These blocks can be composted
 ## Lichen Moss
 * Emits light level of 15 when stepped on or powered by a nearby redstone signal
 ## Lichen Cordyceps
 * Eating one will increase the air supply of a player
+** Lichen Vines
+* Lichen Vine acts like a scaffolding except it places more vines below when interacted with
 ## Potted Lichen plants
 * Blocks: Potted Lichen Roots, Potted Bowl Lichen
 ## Glow Ink Clumps

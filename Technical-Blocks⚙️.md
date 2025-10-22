@@ -2,6 +2,11 @@
 * Placing an allurite block adjacent to a block that produces sound will mitigate the sounds by 90%
 ## Lumiere Composter
 * Right click a semi-filled composter with lumiere shard will turn the compost into lumiere compost, which drops glowstone dust when it's fully filled
+## Mole Burrow
+* Mole Burrows are a home source for moles and it works similar to beehives
+* Collecting it with silk touch drops the entire block with the mole being inside
+* Mining Pouches are generated from these blocks. It only increases when a mole digs back into the burrow
+* Full Mining Pouches can be returned and it will start spitting gifts like a vault block
 ## Combustion Table
 * A new workstation table that allows the players to customize their own silver bombs. 
 * Gunpowder increases the blast radius

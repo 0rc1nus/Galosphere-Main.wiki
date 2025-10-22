@@ -19,6 +19,8 @@
 ## Crystal lamps
 * Blocks: Amethyst lamp, Allurite lamp, Lumiere lamp
 * Emits a light level of 15
+## Tuff Dirt
+* Can be crafted with tuff and dirt
 ## Opal Building Blocks
 * Blocks: Opal Sapling, Opal Log, Block of Opal, Opal Bricks, Opal Bricks Slab, Opal Bricks Stairs, Opal Bricks Wall, Chiseled Opal
 ## Lichen Blocks

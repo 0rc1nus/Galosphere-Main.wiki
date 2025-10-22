@@ -19,7 +19,7 @@
 ## Crystal lamps
 * Blocks: Amethyst lamp, Allurite lamp, Lumiere lamp
 * Emits a light level of 15
-# Opal Building Blocks
+## Opal Building Blocks
 * Blocks: Opal Sapling, Opal Log, Block of Opal, Opal Bricks, Opal Bricks Slab, Opal Bricks Stairs, Opal Bricks Wall, Chiseled Opal
 ## Lichen Blocks
 * Blocks: Lichen Moss, Bowl Lichen, Lichen Roots, Lichen Shelf, Lichen Cordyceps plant

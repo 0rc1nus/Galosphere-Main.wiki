@@ -1,9 +1,13 @@
-## Silver
+## Palladium
 * Items: Palladium Ingot, Raw Palladium, Palladium Nugget
 ## Crystal shards
 * Items: Allurite shard, Lumiere Shard
 ## Rope Dart
 * Rope Dart can be crafted with an Allurite Shard and a String. When thrown, a player must continue holding until it can attaches something. The rope will automatically pull the player to the attached direction similar to a grappling hook. However, player's horizontal inputs can affect the pulling movement
+## Monstrometer
+* Monstrometer is a Palladium Trinket that can detect Monster areas by emitting blue or yellow indicator particles. 
+* Blue Particle: Monsters can spawn
+* Yellow Particle: Monsters cannot spawn
 ## Palladium Bomb
 * This projectile can be customized with combustion table to enhance its traits. As expected, they will explode after a certain amount of time. They can only explode blocks that have a low resistance
 ## Sterling Armor

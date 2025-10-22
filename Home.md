@@ -1,6 +1,6 @@
 ## Welcome to the Galosphere wiki!
 
-![](https://cdn.discordapp.com/attachments/965279556036599909/990026517687967804/crystal_canyons.png)
+![](https://i.postimg.cc/bw1VDy1Q/GALOSPHERE.png)
 
 <p align="center">
 

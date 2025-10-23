@@ -1,5 +1,9 @@
 ## Allurite block
 * Placing an allurite block adjacent to a block that produces sound will mitigate the sounds by 90%
+## Burrow Anchor
+* Burrow Anchor is a new technical block that acts like a teleporter except the bottom needs to have a sculk linkage to another Anchor
+* Once connected, player can sneak on top of the anchor and burrow it like the Warden
+![alt](https://i.postimg.cc/j55rr3yn/2025-10-22-20-08-02.png)
 ## Lumiere Composter
 * Right click a semi-filled composter with lumiere shard will turn the compost into lumiere compost, which drops glowstone dust when it's fully filled
 ## Mole Burrow

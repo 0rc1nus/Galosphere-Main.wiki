@@ -1,15 +1,16 @@
 ## Crystal Canyons
+* This cave biome can be found in any biomes but it is most commonly found in mountains area
 * These can be found all around the world, but it is most commonly found in cold biomes
 * Contains massive crystals and calcite patches
 
 ## Lichen Caves
-* This cave biome can be found in any biomes. But they generate in bigger chunks if it is in a humid area. 
+* This cave biome can be found in any biomes. But they generate in bigger chunks if it is in a humid area
 * Contains lichen moss patches
 * Contains large lichen mushrooms
 * Contains tall lichen cordyceps
 
 ## Pink Salt Caves
-* Usually found in mountainous areas
+* This cave biome can be found in any biomes but it is most commonly found in mountains area
 * Covered in pink salt patches that are placed in a noise map
 * Covered in pink salt straw clusters
 * Contains mini pink salt pools
